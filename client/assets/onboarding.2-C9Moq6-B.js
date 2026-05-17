@@ -1,0 +1,1 @@
+import{j as o}from"./index-DmBJYhWn.js";import{O as e}from"./OnboardingStep-PHM4_t0g.js";import"./Ads-DCA6K9v6.js";const n=()=>o.jsx(e,{stepNum:2,total:6,question:"How old are you?",options:[{emoji:"🎓",label:"18 – 24"},{emoji:"💼",label:"25 – 34"},{emoji:"🧭",label:"35 – 44"},{emoji:"🌿",label:"45+"}],nextTo:"/onboarding/3"});export{n as component};
